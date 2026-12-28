@@ -163,31 +163,31 @@ export default function MenuGulaGula() {
 
   return (
     <div className="min-h-screen bg-black relative overflow-x-hidden flex justify-center py-8 px-4">
-                {/* FOTOS FLOTANTES IZQUIERDA */}
-      <div aria-hidden="true" className="block pointer-events-none select-none z-20 lg:z-0">
+            {/* FOTOS FLOTANTES IZQUIERDA */}
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0">
         <img
           src="/fondo4.jpeg"
           alt=""
-          className="fixed -top-3 -left-8 lg:-top-2 lg:-left-6 w-44 h-44 lg:w-70 lg:h-70 max-w-none object-contain -rotate-12 mix-blend-lighten"
+          className="fixed -top-2 -left-4 w-36 h-36 lg:w-70 lg:h-70 max-w-none object-contain -rotate-12 mix-blend-lighten opacity-70 lg:opacity-100"
         />
         <img
           src="/fondo3.jpeg"
           alt=""
-          className="fixed -bottom-4 -left-8 lg:-bottom-1 lg:-left-4 w-48 h-48 lg:w-88 lg:h-88 max-w-none object-contain -rotate-6 mix-blend-lighten"
+          className="fixed -bottom-1 -left-4 w-40 h-40 lg:w-88 lg:h-88 max-w-none object-contain -rotate-6 mix-blend-lighten opacity-70 lg:opacity-100"
         />
       </div>
 
       {/* FOTOS FLOTANTES DERECHA */}
-      <div aria-hidden="true" className="block pointer-events-none select-none z-20 lg:z-0">
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0">
         <img
           src="/fondo2.jpeg"
           alt=""
-          className="fixed -top-3 -right-8 lg:-top-2 lg:-right-4 w-44 h-44 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten"
+          className="fixed -top-2 -right-4 w-36 h-36 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten opacity-70 lg:opacity-100"
         />
         <img
           src="/fondo1.jpeg"
           alt=""
-          className="fixed -bottom-6 -right-8 lg:-bottom-6 lg:-right-4 w-48 h-48 lg:w-84 lg:h-84 max-w-none object-contain rotate-6 mix-blend-lighten"
+          className="fixed -bottom-4 -right-4 w-40 h-40 lg:w-84 lg:h-84 max-w-none object-contain rotate-6 mix-blend-lighten opacity-70 lg:opacity-100"
         />
       </div>
 
