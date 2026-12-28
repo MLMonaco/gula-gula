@@ -163,7 +163,7 @@ export default function MenuGulaGula() {
 
   return (
     <div className="min-h-screen bg-black relative overflow-x-hidden flex justify-center py-8 px-4">
-      <div aria-hidden="true" className="hidden lg:block pointer-events-none select-none z-0">
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0">
         <img
           src="/fondo4.jpeg"
           alt=""
@@ -176,7 +176,7 @@ export default function MenuGulaGula() {
         />
       </div>
 
-      <div aria-hidden="true" className="hidden lg:block pointer-events-none select-none z-0">
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0">
         <img
           src="/fondo2.jpeg"
           alt=""
