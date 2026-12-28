@@ -1,5 +1,4 @@
 "use client";
-export const dynamic = "force-dynamic";
 
 import { useEffect, useState } from "react";
 import { supabase } from "../supabase";
@@ -235,6 +234,42 @@ export default function PanelCocina() {
       setNuevosIngredientes("");
     }
   };
+
+   if (!autorizado) {
+    return (
+      <main className="min-h-screen bg-zinc-950 text-white flex items-center justify-center p-4">
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (claveIngresada === CLAVE_ADMIN) setAutorizado(true);
+            else alert("Contraseña incorrecta");
+          }}
+          className="bg-zinc-900 border-2 border-amber-500/50 rounded-3xl p-8 w-full max-w-sm space-y-4 text-center"
+        >
+          <h1 className="text-2xl font-extrabold text-amber-500">
+            ACCESO COCINA
+          </h1>
+          <p className="text-zinc-400 text-xs">
+            Ingresá la clave de administrador de Gula Gula
+          </p>
+          <input
+            type="password"
+            placeholder="Contraseña"
+            value={claveIngresada}
+            onChange={(e) => setClaveIngresada(e.target.value)}
+            className="w-full bg-zinc-950 border border-zinc-700 rounded-xl p-3 text-sm text-center"
+          />
+          <button
+            type="submit"
+            className="w-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-extrabold py-3 rounded-xl text-sm cursor-pointer"
+          >
+            Entrar al Panel
+          </button>
+        </form>
+      </main>
+    );
+  }
+
     // Filtrar solo los pedidos de HOY para la pantalla de cocina
   const hoyTexto = new Date().toLocaleDateString("es-AR");
   const pedidosDeHoy = pedidos.filter(
@@ -340,40 +375,7 @@ export default function PanelCocina() {
     window.open(url, "_blank");
   };
 
-  if (!autorizado) {
-    return (
-      <main className="min-h-screen bg-zinc-950 text-white flex items-center justify-center p-4">
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            if (claveIngresada === CLAVE_ADMIN) setAutorizado(true);
-            else alert("Contraseña incorrecta");
-          }}
-          className="bg-zinc-900 border-2 border-amber-500/50 rounded-3xl p-8 w-full max-w-sm space-y-4 text-center"
-        >
-          <h1 className="text-2xl font-extrabold text-amber-500">
-            ACCESO COCINA
-          </h1>
-          <p className="text-zinc-400 text-xs">
-            Ingresá la clave de administrador de Gula Gula
-          </p>
-          <input
-            type="password"
-            placeholder="Contraseña"
-            value={claveIngresada}
-            onChange={(e) => setClaveIngresada(e.target.value)}
-            className="w-full bg-zinc-950 border border-zinc-700 rounded-xl p-3 text-sm text-center"
-          />
-          <button
-            type="submit"
-            className="w-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-extrabold py-3 rounded-xl text-sm cursor-pointer"
-          >
-            Entrar al Panel
-          </button>
-        </form>
-      </main>
-    );
-  }
+ 
 
 
   return (
