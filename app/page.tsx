@@ -182,7 +182,7 @@ export default function MenuGulaGula() {
         <img
           src="/fondo2.jpeg"
           alt=""
-          className="fixed -top-2 -right-4 w-36 h-36 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten opacity-70 lg:opacity-100"
+          className="fixed top-20 -right-4 w-36 h-36 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten opacity-70 lg:opacity-100"
         />
         <img
           src="/fondo1.jpeg"
