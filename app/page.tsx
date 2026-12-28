@@ -179,27 +179,23 @@ export default function MenuGulaGula() {
       </div>
 
 
-      {/* FOTOS FLOTANTES DERECHA */}
-      <div aria-hidden="true" className="block pointer-events-none select-none z-0 lg:z-0">
-        <img
-          src="/fondo2.jpeg"
-          alt=""
-          className="fixed -top-3 -right-8 lg:-top-2 lg:-right-4 w-44 h-44 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten"
-        />
-        <img
-          src="/fondo1.jpeg"
-          alt=""
-          className="fixed -bottom-6 -right-8 lg:-bottom-6 lg:-right-4 w-48 h-48 lg:w-84 lg:h-84 max-w-none object-contain rotate-6 mix-blend-lighten"
-        />
-           {/* Foto duplicada solo en celular (mitad derecha) */}
+            {/* FOTOS FLOTANTES IZQUIERDA */}
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0">
         <img
           src="/fondo4.jpeg"
           alt=""
-          className="lg:hidden fixed top-1/2 -right-6 w-36 h-36 max-w-none object-contain -rotate-12 mix-blend-lighten"
+          className="fixed top-2 -left-6 lg:-top-2 lg:-left-6 w-36 h-36 lg:w-70 lg:h-70 max-w-none object-contain -rotate-12"
         />
-
-      </div>
-
+        <img
+          src="/fondo2.jpeg"
+          alt=""
+          className="lg:hidden fixed top-[42%] -left-6 w-36 h-36 max-w-none object-contain rotate-12"
+        />
+        <img
+          src="/fondo3.jpeg"
+          alt=""
+          className="fixed bottom-2 -left-6 lg:-bottom-1 lg:-left-4 w-36 h-36 lg:w-88 lg:h-88 max-w-none object-contain -rotate-6"
+        />
       </div>
 
       {/* FOTOS FLOTANTES DERECHA */}
@@ -207,15 +203,22 @@ export default function MenuGulaGula() {
         <img
           src="/fondo2.jpeg"
           alt=""
-          className="fixed -top-2 -right-4 w-36 h-36 lg:w-80 lg:h-80 max-w-none object-contain rotate-12 mix-blend-lighten opacity-70 lg:opacity-100"
+          className="fixed top-[20%] -right-6 lg:-top-2 lg:-right-4 w-36 h-36 lg:w-80 lg:h-80 max-w-none object-contain rotate-12"
+        />
+        <img
+          src="/fondo4.jpeg"
+          alt=""
+          className="lg:hidden fixed top-[62%] -right-6 w-36 h-36 max-w-none object-contain -rotate-12"
         />
         <img
           src="/fondo1.jpeg"
           alt=""
-          className="fixed -bottom-4 -right-4 w-40 h-40 lg:w-84 lg:h-84 max-w-none object-contain rotate-6 mix-blend-lighten opacity-70 lg:opacity-100"
+          className="fixed bottom-2 -right-6 lg:-bottom-6 lg:-right-4 w-36 h-36 lg:w-84 lg:h-84 max-w-none object-contain rotate-6"
         />
-        
       </div>
+
+      <main className="relative z-10 w-[82%] sm:w-full max-w-3xl bg-zinc-950 text-white rounded-3xl border-2 border-amber-500/50 shadow-2xl shadow-black p-4 md:p-8 pb-28">
+
 
 
       <main className="relative z-10 w-[82%] sm:w-full max-w-3xl bg-zinc-950/95 text-white rounded-3xl border-2 border-amber-500/50 shadow-2xl shadow-black p-4 md:p-8 pb-28">
@@ -478,7 +481,7 @@ export default function MenuGulaGula() {
               <p><strong>Pago:</strong> {pedidoActivo.metodo_pago}</p>
             </div>
 
-            <ul className="border-t border-b border-zinc-800 py-3 space-y-2 text-sm">
+                        <ul className="border-t border-b border-zinc-800 py-3 space-y-2 text-sm">
               {pedidoActivo.items.map((item: any, idx: number) => (
                 <li key={idx}>
                   <div className="flex justify-between">
@@ -490,15 +493,16 @@ export default function MenuGulaGula() {
                       ⚠️ {item.observacion}
                     </span>
                   )}
-                   {pedidoActivo.direccion.startsWith("Envío a ") && (
-             <li className="flex justify-between text-amber-400 mt-3 pt-2 border-t border-zinc-800">
-               <span>• Envío a domicilio</span>
-               <span>+${COSTO_ENVIO.toLocaleString("es-AR")}</span>
-             </li>
-           )}
                 </li>
               ))}
+              {pedidoActivo.direccion.startsWith("Envío a ") && (
+                <li className="flex justify-between text-amber-400 mt-3 pt-2 border-t border-zinc-800">
+                  <span>• Envío a domicilio</span>
+                  <span>+${COSTO_ENVIO.toLocaleString("es-AR")}</span>
+                </li>
+              )}
             </ul>
+
 
             <div className="flex justify-between font-extrabold text-lg">
               <span>Total:</span>
