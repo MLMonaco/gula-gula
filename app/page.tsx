@@ -222,7 +222,7 @@ export default function MenuGulaGula() {
       </div>
 
 
-      <main className="relative z-10 w-[82%] sm:w-full max-w-3xl bg-zinc-950 text-white rounded-3xl border-2 border-amber-500/50 shadow-2xl shadow-black p-4 md:p-8 pb-28">
+      <main className="relative z-10 w-[82%] sm:w-full max-w-3xl bg-zinc-950/95 text-white rounded-3xl border-2 border-amber-500/50 shadow-2xl shadow-black p-4 md:p-8 pb-28">
         <header className="border-b border-zinc-800 pb-6 mb-6 flex flex-col items-center text-center">
           <img
             src="/logo.jpeg"
