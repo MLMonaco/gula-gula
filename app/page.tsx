@@ -208,7 +208,7 @@ export default function MenuGulaGula() {
         <img
           src="/fondo4.jpeg"
           alt=""
-          className="lg:hidden fixed top-[62%] -right-6 w-36 h-36 max-w-none object-contain -rotate-12"
+          className="lg:hidden fixed top-[40%] -right-6 w-36 h-36 max-w-none object-contain -rotate-12"
         />
         <img
           src="/fondo1.jpeg"
