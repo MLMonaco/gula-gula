@@ -165,10 +165,10 @@ export default function MenuGulaGula() {
     <div className="min-h-screen bg-black relative overflow-x-hidden flex justify-center py-8 px-4">
              {/* FOTOS FLOTANTES IZQUIERDA */}
       <div aria-hidden="true" className="block pointer-events-none select-none z-0">
-        <img
-          src="/fondo4.jpeg"
-          alt=""
-          className="fixed top-2 -left-6 lg:-top-2 lg:-left-6 w-36 h-36 lg:w-70 lg:h-70 max-w-none object-contain -rotate-12 mix-blend-lighten"
+       // <img
+       //   src="/fondo4.jpeg"
+      //    alt=""
+      //    className="fixed top-2 -left-6 lg:-top-2 lg:-left-6 w-36 h-36 lg:w-70 lg:h-70 max-w-none object-contain -rotate-12 mix-blend-lighten"
         />
         <img
           src="/fondo2.jpeg"
