@@ -184,7 +184,7 @@ export default function MenuGulaGula() {
 
 
       {/* FOTOS FLOTANTES DERECHA */}
-      <div aria-hidden="true" className="block pointer-events-none select-none z-20 lg:z-0">
+      <div aria-hidden="true" className="block pointer-events-none select-none z-0 lg:z-0">
         <img
           src="/fondo2.jpeg"
           alt=""
